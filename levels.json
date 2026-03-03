@@ -1,0 +1,957 @@
+{
+  "version": "1.0.0",
+  "info": {
+    "author": "Your Name",
+    "description": "Platform Game Level Pack",
+    "totalLevels": 100
+  },
+  "levels": [
+    {
+      "id": 1,
+      "name": "First Steps",
+      "difficulty": "easy",
+      "map": [
+        "                                                                          ",
+        "                                                                          ",
+        "                          o       o       o                               ",
+        "                                                                          ",
+        "              o          xxx     xxx     xxx          o                   ",
+        "             xxx                                     xxx                  ",
+        "                                                                          ",
+        "   @                                                                      ",
+        "   xxxxxxxxxxx       xxxxxxxxx       xxxxxxxxx       xxxxxxxxxxxxxxxxxx   ",
+        "            x        x       x       x        x      x                x   ",
+        "            x!!!!!!!xx       x!!!!!!!x        x!!!!!!x                x   ",
+        "            xxxxxxxxxx       xxxxxxxxxxxxxxxxxxxxxxxxx                x   ",
+        "                                                                      x   "
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Rolling Danger",
+      "difficulty": "easy",
+      "map": [
+        "                                                                                 ",
+        "                                                                                 ",
+        "   o       o       o       o       o       o       o       o       o       o    ",
+        "  xxx     xxx     xxx     xxx     xxx     xxx     xxx     xxx     xxx     xxx   ",
+        "                                                                                 ",
+        "   =         =         =         =         =         =         =         =      ",
+        "  xxx       xxx       xxx       xxx       xxx       xxx       xxx       xxx     ",
+        "                                                                                 ",
+        "   @                                                                             ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Drip Zone",
+      "difficulty": "easy",
+      "map": [
+        "                                                                      ",
+        "   v     v     v     v     v     v     v     v     v     v     v      ",
+        "                                                                      ",
+        "   o     o     o     o     o     o     o     o     o     o     o      ",
+        "  xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx     ",
+        "                                                                      ",
+        "   @                                                                  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "                                                                      "
+      ]
+    },
+    {
+      "id": 4,
+      "name": "The Climb",
+      "difficulty": "easy",
+      "map": [
+        "                                                               o       ",
+        "                                                              xxx      ",
+        "                                                    o                  ",
+        "                                                   xxx                 ",
+        "                                         o                             ",
+        "                                        xxx                            ",
+        "                              o                                        ",
+        "                             xxx                                       ",
+        "                   o                                                   ",
+        "                  xxx                                                  ",
+        "        o                                                              ",
+        "       xxx                                                             ",
+        "   @                                                                   ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "                      !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Zigzag",
+      "difficulty": "easy",
+      "map": [
+        "                                                                        ",
+        "   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o       ",
+        "   x   x   x   x   x   x   x   x   x   x   x   x   x   x   x   x       ",
+        "   x   x   x   x   x   x   x   x   x   x   x   x   x   x   x   x       ",
+        "   x                                                               x    ",
+        "   x   |       |       |       |       |       |       |       |   x    ",
+        "   x                                                               x    ",
+        "   x   @                                                           x    ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Island Hop",
+      "difficulty": "easy",
+      "map": [
+        "                                                                             ",
+        "         o               o               o               o                  ",
+        "        xxx             xxx             xxx             xxx                  ",
+        "         x               x               x               x                  ",
+        "         x               x               x               x                  ",
+        "   @     x               x               x               x                  ",
+        "   xxxxxxx               x               x               xxxxxxxxxxxxxxxxxx  ",
+        "          x!!!!!!!!!!!!!!!x!!!!!!!!!!!!!!!x!!!!!!!!!!!!!!!!x                 ",
+        "          xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx                "
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Bounce Back",
+      "difficulty": "medium",
+      "map": [
+        "                                                                           ",
+        "   o                                                                  o   ",
+        "  xxx    =    =    =    =    =    =    =    =    =    =    =    =     xxx  ",
+        "  x x   xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx   x x  ",
+        "  x x                                                               x x  ",
+        "  x x   |    |    |    |    |    |    |    |    |    |    |    |    x x  ",
+        "  x x                                                               x x  ",
+        "  x x  @                                                             x x  ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  "
+      ]
+    },
+    {
+      "id": 8,
+      "name": "The Gauntlet",
+      "difficulty": "medium",
+      "map": [
+        "                                                                                    ",
+        "   o             o             o             o             o             o          ",
+        "  xxx            xxx           xxx           xxx           xxx           xxx         ",
+        "  x  v           x  v          x  v          x  v          x  v          x  v       ",
+        "  x              x             x             x             x             x           ",
+        "  x    =   =     x    =   =    x    =   =    x    =   =    x    =   =    x           ",
+        "  x   xxx xxx    x   xxx xxx   x   xxx xxx   x   xxx xxx   x   xxx xxx   x           ",
+        "  x              x             x             x             x             x           ",
+        "  x  @           x             x             x             x             x           ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Coin Tower",
+      "difficulty": "medium",
+      "map": [
+        "                                             o      ",
+        "                                            xxx     ",
+        "                                   o               ",
+        "                                  xxx               ",
+        "                         o                         ",
+        "                        xxx                        ",
+        "               o                                   ",
+        "              xxx                                  ",
+        "     o                                             ",
+        "    xxx                                            ",
+        "   @                   !!!!!!!!!!!!!!!!!!!!!!!!    ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx    ",
+        "                      x                       x    ",
+        "                      x!!!!!!!!!!!!!!!!!!!!!  x    ",
+        "                      xxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Rush Hour",
+      "difficulty": "medium",
+      "map": [
+        "                                                                                    ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o    ",
+        "                                                                                    ",
+        "  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  xx  ",
+        "  x    x  x    x  x    x  x    x  x    x  x    x  x    x  x    x  x    x  x    x  ",
+        "  x    x  x    x  x    x  x    x  x    x  x    x  x    x  x    x  x    x  x    x  ",
+        "   @                                                                               ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Lava Lake",
+      "difficulty": "medium",
+      "map": [
+        "                                                                              ",
+        "   o           o           o           o           o           o              ",
+        "  xxx         xxx         xxx         xxx         xxx         xxx             ",
+        "  x  x       x  x       x  x       x  x       x  x       x  x               ",
+        "  x   x     x   x     x   x     x   x     x   x     x   x                   ",
+        "  x    x   x    x   x    x   x    x   x    x   x    x                        ",
+        "  x  @  x x     x x     x x     x x     x x     x                            ",
+        "  xxxxxxxxx     xxxxxxxxxxxxxxxxxxxxxxxxxxx     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "          x!!!!!x                         x!!!!!x                             ",
+        "          xxxxxxx                         xxxxxxx                             "
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Sky Bridge",
+      "difficulty": "medium",
+      "map": [
+        "                                                                                 ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o     ",
+        "                                                                                 ",
+        "   x     x     x     x     x     x     x     x     x     x     x     x     x    ",
+        "   x     x     x     x     x     x     x     x     x     x     x     x     x    ",
+        "   x     x     x     x     x     x     x     x     x     x     x     x     x    ",
+        "   x  @  x     x     x     x     x     x     x     x     x     x     x     x    ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "         !     !     !     !     !     !     !     !     !     !     !     !    "
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Maze Runner",
+      "difficulty": "medium",
+      "map": [
+        "                                                                           ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   x    o    x         x    o    x         x    o    x         x    o    x",
+        "   x    x    x    o    x    x    x    o    x    x    x    o    x    x    x",
+        "   x    x    xxxxxxxxxx x    x    xxxxxxxxxx x    x    xxxxxxxxxx x    x  x",
+        "   x    x               x    x               x    x               x    x  x",
+        "   x   xxx    !!!   xxx xxx   xxx    !!!   xxx xxx   xxx    !!!   xxx xxx  x",
+        "   x @  x               x               x               x               x  x",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Double Trouble",
+      "difficulty": "medium",
+      "map": [
+        "                                                                         ",
+        "   o         o         o         o         o         o         o         ",
+        "  xxx       xxx       xxx       xxx       xxx       xxx       xxx         ",
+        "  x  =      x  =      x  =      x  =      x  =      x  =      x  =       ",
+        "  xxx       xxx       xxx       xxx       xxx       xxx       xxx         ",
+        "  x   |     x   |     x   |     x   |     x   |     x   |     x   |       ",
+        "  xxx       xxx       xxx       xxx       xxx       xxx       xxx         ",
+        "  x  @      x         x         x         x         x         x           ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!  "
+      ]
+    },
+    {
+      "id": 15,
+      "name": "The Vault",
+      "difficulty": "medium",
+      "map": [
+        "                                                                              ",
+        "                           o  o  o  o  o  o                                  ",
+        "                                                                              ",
+        "   @       xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx       xxxxxxxxxxxxxxxxxx  ",
+        "   xxxxxxxx x                                    x       x                x  ",
+        "            x   !!!!   !!!!!!!!!!!!   !!!!   !!!  x       x   !!!!!!!!!   x  ",
+        "            x                                    x       x                x  ",
+        "            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx       xxxxxxxxxxxxxxxxxx  ",
+        "                                                                              "
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Pendulum",
+      "difficulty": "medium",
+      "map": [
+        "                                                                              ",
+        "   o    o    o    o    o    o    o    o    o    o    o    o    o    o    o    ",
+        "  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  ",
+        "                                                                              ",
+        "   |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    ",
+        "                                                                              ",
+        "   =    =    =    =    =    =    =    =    =    =    =    =    =    =    =    ",
+        "  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  ",
+        "   @                                                                          ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Stairway",
+      "difficulty": "medium",
+      "map": [
+        "                                                                                      o  ",
+        "                                                                               xxxxxxxx  ",
+        "                                                                 o                       ",
+        "                                                          xxxxxxxx                       ",
+        "                                            o                                            ",
+        "                                     xxxxxxxx                                            ",
+        "                       o                                                                 ",
+        "                xxxxxxxx                                                                 ",
+        "   o                                                                                     ",
+        "   xxxxxxxx                                                                              ",
+        "   @                !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!         ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx     "
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Coin Factory",
+      "difficulty": "hard",
+      "map": [
+        "                                                                                     ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o   ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x   ",
+        "   x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v   ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x   ",
+        "   x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =   ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x   ",
+        "   @                                                                                 ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Serpent",
+      "difficulty": "hard",
+      "map": [
+        "                                                                                 ",
+        "                                                                           o     ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   x                                                                           x",
+        "   x   !!!!   |   |   |   !!!!   =   =   =   !!!!   v   v   v   !!!!   !!!   x",
+        "   x                                                                           x",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   x                                                                           x",
+        "   x   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o  x",
+        "   x                                                                           x",
+        "   x  @                                                                        x",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "The Crossroads",
+      "difficulty": "hard",
+      "map": [
+        "                                                                              ",
+        "   o              o              o              o              o              ",
+        "  xxx             xxx            xxx            xxx            xxx            ",
+        "  x  x           x  x          x  x           x  x          x  x            ",
+        "  x   x         x   x        x   x           x   x        x   x             ",
+        "  x    x       x    x      x    x           x    x      x    x              ",
+        "  x     x     x     x    x     x           x     x    x     x               ",
+        "  x      x   x      x  x      x           x      x  x      x                ",
+        "  x  @    x x       xx        x           x        xx       x                ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx   ",
+        "             !!!!!!!!!!!!!                         !!!!!!!!!!!!!              "
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Bounce Castle",
+      "difficulty": "hard",
+      "map": [
+        "                                                                                  ",
+        "                          o  o  o  o  o  o  o  o  o  o                           ",
+        "                                                                                  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "   x                                                                           x ",
+        "   x   =   =   =   =   =   =   =   =   =   =   =   =   =   =   =   =   =   =  x ",
+        "   x  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  x ",
+        "   x                                                                           x ",
+        "   x   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  x ",
+        "   x                                                                           x ",
+        "   x  @                                                                        x ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Speed Run",
+      "difficulty": "hard",
+      "map": [
+        "                                                                                    ",
+        "   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o  ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  ",
+        "  x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x !  ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  ",
+        "   @                                                                               ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Abyss",
+      "difficulty": "hard",
+      "map": [
+        "                                                                            ",
+        "   o                                                                   o   ",
+        "  xxx   v   v   v   v   v   v   v   v   v   v   v   v   v   v   v   xxx  ",
+        "  x x                                                               x x  ",
+        "  x x   =   =   =   =   =   =   =   =   =   =   =   =   =   =   =  x x  ",
+        "  x x  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  x x  ",
+        "  x x                                                               x x  ",
+        "  x x   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |  x x  ",
+        "  x x                                                               x x  ",
+        "  x x  @                                                            x x  ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "The Labyrinth",
+      "difficulty": "hard",
+      "map": [
+        "                                                                                 ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   x   o   x       x   o   x       x   o   x       x   o   x       x   o   x   x",
+        "   x   x   x   o   x   x   x   o   x   x   x   o   x   x   x   o   x   x   x   x",
+        "   x   x   xxxxxxx x   x   xxxxxxx x   x   xxxxxxx x   x   xxxxxxx x   x   x   x",
+        "   x   x           x   x           x   x           x   x           x   x   x   x",
+        "   x  xxx  !!  xxx xxx  xxx  !!  xxx xxx  xxx  !!  xxx xxx  xxx  !! xxx xxx  xxx x",
+        "   x @                                                                          x",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Rain of Fire",
+      "difficulty": "hard",
+      "map": [
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "                                                                                  ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  ",
+        "                                                                                  ",
+        "   =    =    =    =    =    =    =    =    =    =    =    =    =    =    =    =   ",
+        "  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx  xxx ",
+        "   @                                                                              ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 26,
+      "name": "The Elevator",
+      "difficulty": "hard",
+      "map": [
+        "                                                      o  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "   x  o                                               x  ",
+        "   x  xxx     |     |     |     |     |     |     |   x  ",
+        "   x                                                  x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "   x  o                                               x  ",
+        "   x  xxx     =     =     =     =     =     =     =   x  ",
+        "   x         xxx   xxx   xxx   xxx   xxx   xxx   xxx  x  ",
+        "   x                                                  x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "   x  @                   !!!!!!!!!!!!!!!!!!!!!!!!!!  x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Precision Jump",
+      "difficulty": "hard",
+      "map": [
+        "                                                                              o   ",
+        "                                                                             xxx  ",
+        "                                                                  o              ",
+        "                                                                 xxx              ",
+        "                                                      o                           ",
+        "                                                     xxx                          ",
+        "                                          o                                       ",
+        "                                         xxx                                      ",
+        "                             o                                                    ",
+        "                            xxx                                                   ",
+        "                 o                                                                ",
+        "                xxx                                                               ",
+        "   @                    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!     ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Minefield",
+      "difficulty": "hard",
+      "map": [
+        "                                                                              ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  ",
+        "   x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  ",
+        "   x     x     x     x     x     x     x     x     x     x     x     x     x  ",
+        "   x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  ",
+        "   x     x     x     x     x     x     x     x     x     x     x     x     x  ",
+        "   x  @                                                                     x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "The Gauntlet II",
+      "difficulty": "hard",
+      "map": [
+        "                                                                                       ",
+        "   o              o              o              o              o              o         ",
+        "  xxx             xxx            xxx            xxx            xxx            xxx        ",
+        "  x  v  v  v      x  v  v  v     x  v  v  v    x  v  v  v     x  v  v  v    x           ",
+        "  x               x              x              x              x              x          ",
+        "  x   =  =  =  =  x  =  =  =  =  x  =  =  =  =  x  =  =  =  =  x  =  =  =  x          ",
+        "  x  xxx xxx xxx  x  xxx xxx xxx  x  xxx xxx xxx  x  xxx xxx xxx  x  xxx xxx  x          ",
+        "  x               x              x              x              x              x          ",
+        "  x  @             x              x              x              x              x         ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Chaos Chamber",
+      "difficulty": "hard",
+      "map": [
+        "                                                                                 ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   x                                                                           x",
+        "   x   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o  x",
+        "   x                                                                           x",
+        "   x   v   |   =   v   |   =   v   |   =   v   |   =   v   |   =   v   |   =  x",
+        "   x  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  x",
+        "   x                                                                           x",
+        "   x   !!!   !!!   !!!   !!!   !!!   !!!   !!!   !!!   !!!   !!!   !!!   !!!   x",
+        "   x                                                                           x",
+        "   x  @                                                                        x",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Spiral Tower",
+      "difficulty": "hard",
+      "map": [
+        "                                                                o  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "   x  o                                                         x  ",
+        "   x  xxx   |   |   |   |   |   |   |   |   |   |   |   |   |  x  ",
+        "   x                                                            x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "   x  o                                                         x  ",
+        "   x  xxx   =   =   =   =   =   =   =   =   =   =   =   =   =  x  ",
+        "   x       xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  x  ",
+        "   x                                                            x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ",
+        "   x  o   v   v   v   v   v   v   v   v   v   v   v   v   v    x  ",
+        "   x  xxx                                                       x  ",
+        "   x                              !!!!!!!!!!!!!!!!!!!!!!!!!!    x  ",
+        "   x  @                                                         x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "
+      ]
+    },
+    {
+      "id": 32,
+      "name": "The Grinder",
+      "difficulty": "hard",
+      "map": [
+        "                                                                             ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o    ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x    ",
+        "   x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x    ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x    ",
+        "   x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x    ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x    ",
+        "   x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x    ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x    ",
+        "   @                                                                         ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Fire Storm",
+      "difficulty": "expert",
+      "map": [
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "                                                                                    ",
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "                                                                                    ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx ",
+        "  x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx ",
+        "   @                                                                                ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 34,
+      "name": "The Labyrinth II",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                          ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   x  o  x     x  o  x     x  o  x     x  o  x     x  o  x     x  o  x     x  o  x     x",
+        "   x  x  x  o  x  x  x  o  x  x  x  o  x  x  x  o  x  x  x  o  x  x  x  o  x  x  x  o x",
+        "   x  x  xxxxx  x  x  xxxxx  x  x  xxxxx  x  x  xxxxx  x  x  xxxxx  x  x  xxxxx  x  x  x",
+        "   x  x         x  x         x  x         x  x         x  x         x  x         x  x  x",
+        "   x xxx  !! xxx xxx  !! xxx xxx  !! xxx xxx  !! xxx xxx  !! xxx xxx  !! xxx xxx  !! xxx x",
+        "   x @                                                                                   x",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Death March",
+      "difficulty": "expert",
+      "map": [
+        "                                                                              ",
+        "   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o    ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx     ",
+        "  x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x   ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx     ",
+        "        v       v       v       v       v       v       v       v             ",
+        "  @                                                                           ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "  !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Inferno",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                    ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   x                                                                              x",
+        "   x   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o x",
+        "   x                                                                              x",
+        "   x  !!! v !!! v !!! v !!! v !!! v !!! v !!! v !!! v !!! v !!! v !!! v !!! v !!!x",
+        "   x                                                                              x",
+        "   x   =   |   =   |   =   |   =   |   =   |   =   |   =   |   =   |   =   |   =x",
+        "   x  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  x",
+        "   x                                                                              x",
+        "   x  @                                                                           x",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "The Fortress",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                 ",
+        "                                 o  o  o  o  o  o                               ",
+        "   @      xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx      xxxxxxxxxxxxxxxx ",
+        "   xxxxxxxx x                                          x        x             x ",
+        "            x   v   v   v   v   v   v   v   v   v   v  x        x   !!!!!!   x ",
+        "            x                                          x        x             x ",
+        "            x  !!!   !!!   !!!   !!!   !!!   !!!   !!!  x        x   !!!!!!   x ",
+        "            x                                          x        x             x ",
+        "            x   =   =   =   =   =   =   =   =   =   =  x        x   !!!!!!   x ",
+        "            x  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  x        x             x ",
+        "            x                                          x        xxxxxxxxxxxxxxxx",
+        "            xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx                        "
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Maximum Overdrive",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                          ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "   x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  ",
+        "   x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  ",
+        "   x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  ",
+        "   @                                                                                      ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "The Final Stretch",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                 ",
+        "   o              o              o              o              o              o  ",
+        "  xxx  v  v  v   xxx  v  v  v   xxx  v  v  v   xxx  v  v  v   xxx  v  v  v  xxx ",
+        "  x              x              x              x              x              x  ",
+        "  x  =  =  =  =  x  =  =  =  =  x  =  =  =  =  x  =  =  =  =  x  =  =  =  x  ",
+        "  x xxx xxx xxx  x xxx xxx xxx  x xxx xxx xxx  x xxx xxx xxx  x xxx xxx xxx  x  ",
+        "  x              x              x              x              x              x  ",
+        "  x  |  |  |  |  x  |  |  |  |  x  |  |  |  |  x  |  |  |  |  x  |  |  |  x  ",
+        "  x              x              x              x              x              x  ",
+        "  x !!!!!!!!!!!!  x !!!!!!!!!!!!  x !!!!!!!!!!!!  x !!!!!!!!!!!!  x !!!!!!!!  x  ",
+        "  x  @           x              x              x              x              x  ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Grand Finale",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                                              ",
+        "                                        o                                                                     ",
+        "                                        x                                                                     ",
+        "                                        x                                                                     ",
+        "                                       xxx                                                                    ",
+        "                                       x x                 !!!        !!!  xxx                                ",
+        "                                       x x                 !x!        !x!                                     ",
+        "                                     xxx xxx                x          x                                      ",
+        "                                      x   x                 x   oooo   x       xxx                            ",
+        "                                      x   x                 x          x      x!!!x                           ",
+        "                                      x   x                 xxxxxxxxxxxx       xxx                            ",
+        "                                     xx   xx      x   x      x                                                ",
+        "                                      x   xxxxxxxxx   xxxxxxxx              x x                               ",
+        "                                      x   x           x                    x!!!x                              ",
+        "                                      x   x           x                     xxx                               ",
+        "                                     xx   xx          x                                                       ",
+        "                                      x   x= = = =    x            xxx                                        ",
+        "                                      x   x           x           x!!!x                                       ",
+        "                                      x   x    = = = =x     o      xxx       xxx                              ",
+        "                                     xx   xx          x                     x!!!x                             ",
+        "                              o   o   x   x           x     x                xxv        xxx                   ",
+        "                                      x   x           x              x                 x!!!x                  ",
+        "                             xxx xxx xxx xxx     o o  x!!!!!!!!!!!!!!x                   vx                   ",
+        "                             x xxx x x xxx x          x!!!!!!!!!!!!!!x                                        ",
+        "                             x             x   xxxxxxxxxxxxxxxxxxxxxxx                                        ",
+        "                             xx           xx                                         xxx                      ",
+        "  xxx                         x     x     x                                         x!!!x                xxx  ",
+        "  x x                         x    xxx    x                                          xxx                 x x  ",
+        "  x                           x    xxx    xxxxxxx                        xxxxx                             x  ",
+        "  x                           x           x                              x   x                             x  ",
+        "  x                           xx          x                              x x x                             x  ",
+        "  x                                       x       |xxxx|    |xxxx|     xxx xxx                             x  ",
+        "  x                xxx             o o    x                              x         xxx                     x  ",
+        "  x               xxxxx       xx          x                             xxx       x!!!x          x         x  ",
+        "  x               oxxxo       x    xxx    x                             x x        xxx          xxx        x  ",
+        "  x                xxx        xxxxxxxxxxxxx  x oo x    x oo x    x oo  xx xx                    xxx        x  ",
+        "  x      @          x         x           x!!x    x!!!!x    x!!!!x    xx   xx                    x         x  ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxx           xxxxxxxxxxxxxxxxxxxxxxxxxxxxx     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  "
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Bonus: Coin Rush",
+      "difficulty": "medium",
+      "map": [
+        "                                                                                    ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  ",
+        "   x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  x  ",
+        "   x                                                                            x  ",
+        "   x  @                                                                         x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  ",
+        "      !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !  !    "
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Bonus: Drip City",
+      "difficulty": "hard",
+      "map": [
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "                                                                                    ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx ",
+        "   @                                                                                ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Wave Rider",
+      "difficulty": "hard",
+      "map": [
+        "                                                                                 ",
+        "   o     o     o     o     o     o     o     o     o     o     o     o     o    ",
+        "  xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   ",
+        "  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  =  x  ",
+        "  xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   ",
+        "  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  |  x  ",
+        "  xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   ",
+        "  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  v  x  ",
+        "  xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   ",
+        "  @                                                                              ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx "
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Obstacle Course",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                          ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "   x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  ",
+        "   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx",
+        "         v           v           v           v           v           v           v         ",
+        "   =           =           =           =           =           =           =               ",
+        "  xxx         xxx         xxx         xxx         xxx         xxx         xxx              ",
+        "         |           |           |           |           |           |           |         ",
+        "   @                                                                                       ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 45,
+      "name": "The Dungeon",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                 ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   x  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  x",
+        "   x                                                                           x",
+        "   x  v  |  =  v  |  =  v  |  =  v  |  =  v  |  =  v  |  =  v  |  =  v  |  = x",
+        "   x xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  x",
+        "   x                                                                           x",
+        "   x  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!x",
+        "   x                                                                           x",
+        "   x  @                                                                        x",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Chaos Engine",
+      "difficulty": "expert",
+      "map": [
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "                                                                                    ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx ",
+        "  x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ! x ",
+        "  xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx",
+        "   @                                                                                ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Suspended",
+      "difficulty": "hard",
+      "map": [
+        "                                                                               ",
+        "   o        o        o        o        o        o        o        o        o   ",
+        "  xxx      xxx      xxx      xxx      xxx      xxx      xxx      xxx      xxx  ",
+        "  x  |     x  |     x  |     x  |     x  |     x  |     x  |     x  |     x  ",
+        "  x        x        x        x        x        x        x        x        x  ",
+        "  x  =  =  x  =  =  x  =  =  x  =  =  x  =  =  x  =  =  x  =  =  x  =  =  x  ",
+        "  x xxx    x xxx    x xxx    x xxx    x xxx    x xxx    x xxx    x xxx    x  ",
+        "  x        x        x        x        x        x        x        x        x  ",
+        "  x  @     x        x        x        x        x        x        x        x  ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "     !!     !!     !!     !!     !!     !!     !!     !!                     "
+      ]
+    },
+    {
+      "id": 48,
+      "name": "The Volcano",
+      "difficulty": "expert",
+      "map": [
+        "                                                                              ",
+        "                                    o  o  o                                   ",
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v   ",
+        "                                                                              ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  ",
+        "   x                                                                      x  ",
+        "   x   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o   o  x  ",
+        "   x                                                                      x  ",
+        "   x  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!  !!!x  ",
+        "   x                                                                      x  ",
+        "   x  =  =  =  =  =  =  =  =  =  =  =  =  =  =  =  =  =  =  =  =  =  =  x  ",
+        "   x xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx xxx  x  ",
+        "   x                                                                      x  ",
+        "   x  @                                                                   x  ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  "
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Last Stand",
+      "difficulty": "expert",
+      "map": [
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "                                                                                       ",
+        "   v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  v  ",
+        "                                                                                       ",
+        "   o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  o  ",
+        "   x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  !  x  ",
+        "   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   xxx   ",
+        "         =           =           =           =           =           =           =      ",
+        "        xxx         xxx         xxx         xxx         xxx         xxx         xxx     ",
+        "               |           |           |           |           |           |            ",
+        "   @                                                                                    ",
+        "   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! "
+      ]
+    },
+    {
+      "id": 50,
+      "name": "THE END — Infinite Possible",
+      "difficulty": "expert",
+      "map": [
+        "                                                                                                              ",
+        "                                        o                                                                     ",
+        "                                        x                                                                     ",
+        "                                        x                                                                     ",
+        "                                       xxx                                                                    ",
+        "                                       x x                 !!!        !!!  xxx                                ",
+        "                                       x x                 !x!        !x!                                     ",
+        "                                     xxx xxx                x          x                                      ",
+        "                                      x   x                 x   oooo   x       xxx                            ",
+        "                                      x   x                 x          x      x!!!x                           ",
+        "                                      x   x                 xxxxxxxxxxxx       xxx                            ",
+        "                                     xx   xx      x   x      x                                                ",
+        "                                      x   xxxxxxxxx   xxxxxxxx              x x                               ",
+        "                                      x   x           x                    x!!!x                              ",
+        "                                      x   x           x                     xxx                               ",
+        "                                     xx   xx          x                                                       ",
+        "                                      x   x= = = =    x            xxx                                        ",
+        "                                      x   x           x           x!!!x                                       ",
+        "                                      x   x    = = = =x     o      xxx       xxx                              ",
+        "                                     xx   xx          x                     x!!!x                             ",
+        "                              o   o   x   x           x     x                xxv        xxx                   ",
+        "                                      x   x           x              x                 x!!!x                  ",
+        "                             xxx xxx xxx xxx     o o  x!!!!!!!!!!!!!!x                   vx                   ",
+        "                             x xxx x x xxx x          x!!!!!!!!!!!!!!x                                        ",
+        "                             x             x   xxxxxxxxxxxxxxxxxxxxxxx                                        ",
+        "                             xx           xx                                         xxx                      ",
+        "  xxx                         x     x     x                                         x!!!x                xxx  ",
+        "  x x                         x    xxx    x                                          xxx                 x x  ",
+        "  x                           x    xxx    xxxxxxx                        xxxxx                             x  ",
+        "  x                           x           x                              x   x                             x  ",
+        "  x                           xx          x                              x x x                             x  ",
+        "  x                                       x       |xxxx|    |xxxx|     xxx xxx                             x  ",
+        "  x                xxx             o o    x                              x         xxx                     x  ",
+        "  x               xxxxx       xx          x                             xxx       x!!!x          x         x  ",
+        "  x               oxxxo       x    xxx    x                             x x        xxx          xxx        x  ",
+        "  x                xxx        xxxxxxxxxxxxx  x oo x    x oo x    x oo  xx xx                    xxx        x  ",
+        "  x      @          x         x           x!!x    x!!!!x    x!!!!x    xx   xx                    x         x  ",
+        "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxx           xxxxxxxxxxxxxxxxxxxxxxxxxxxxx     xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  "
+      ]
+    }
+  ]
+}
